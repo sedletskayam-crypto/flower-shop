@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Цветочная лавка «Лепесток» — Заказать</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>🌸 Цветочная лавка «Лепесток»</h1>
+      <p class="mb-0">Свежие букеты с любовью</p>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-flower">
+    <div class="container">
+      <a class="navbar-brand text-white" href="index.html">🌸 Лепесток</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">О проекте</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Заказать</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <h2 class="text-center mb-4">Оформить заказ</h2>
+
+    <div class="row">
+      <div class="col-lg-8 mx-auto">
+        <!-- Вот здесь изменен action и добавлен target="_blank" -->
+        <form id="orderForm" class="order-form" action="https://www.bing.com/search?" method="get" target="_blank">
+          
+          <!-- Скрытое поле, как в примере преподавателя -->
+          <input name="q" type="hidden" value="search">
+          
+          <div class="mb-3">
+            <label for="customerName" class="form-label">Ваше имя</label>
+            <input type="text" class="form-control" id="customerName" name="customer_name" value="Иван" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Тип букета</label>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="bouquet_type" id="typeRoses" value="1">
+              <label class="form-check-label" for="typeRoses">Розы</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="bouquet_type" id="typeTulips" value="2">
+              <label class="form-check-label" for="typeTulips">Тюльпаны</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="bouquet_type" id="typePeonies" value="3">
+              <label class="form-check-label" for="typePeonies">Пионы</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="bouquet_type" id="typeMix" value="10" checked>
+              <label class="form-check-label" for="typeMix">Сюрприз флориста</label>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Способ получения</label>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="delivery" id="deliveryPickup" value="pickup">
+              <label class="form-check-label" for="deliveryPickup">Самовывоз</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="delivery" id="deliveryCourier" value="courier" checked>
+              <label class="form-check-label" for="deliveryCourier">Доставка курьером</label>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label for="quantity" class="form-label">Количество букетов</label>
+            <input type="number" class="form-control" id="quantity" name="quantity" value="1" min="1" max="20" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Дополнительно</label>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="extras" id="extraCard" value="postcard">
+              <label class="form-check-label" for="extraCard">Открытка</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="extras" id="extraVase" value="vase">
+              <label class="form-check-label" for="extraVase">Ваза</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" name="extras" id="extraCandy" value="candy">
+              <label class="form-check-label" for="extraCandy">Конфеты</label>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label for="comment" class="form-label">Комментарий к заказу</label>
+            <input type="text" class="form-control" id="comment" name="comment" value="Без открытки" placeholder="Пожелания флористу">
+          </div>
+
+          <button type="submit" class="btn btn-flower w-100">Отправить заказ</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-0">© 2024 Цветочная лавка «Лепесток»</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>

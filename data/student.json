@@ -1,0 +1,26 @@
+{
+  "student": {
+    "full_name": "Седлецкая Милана Андреевна",
+    "email": "masedletskaya@edu.hse.ru",
+    "photo": "photos/student.jpeg",
+    "test1_url": "https://sedletskayam-crypto.github.io/Test/",
+    "test2_url": "#"
+  },
+  "program": {
+    "name": "Юриспруденция: Цифровой юрист",
+    "description": "Профессия юриста переживает бурную технологизацию: появляются новые методы юридического анализа, подготовки юридических продуктов, трансформируются традиционные области юридического знания. Чтобы подготовить специалистов, которые будут заниматься правом по-новому, мы разработали особую программу бакалавриата – пересмотрели классические дисциплины, усилили «цифровую компоненту» и междисциплинарность.",
+    "website": "https://www.hse.ru/ba/dlawyer/",
+    "head": {
+      "full_name": "Михаил Сергеевич Журавлев",
+      "email": "mzhuravlev@hse.ru",
+      "photo": "photos/supervisor.jpeg",
+      "profile_url": "https://www.hse.ru/staff/mikhail_zhuravlev/?ysclid=mxennanzir585526587"
+    },
+    "manager": {
+      "full_name": "Даниил Андреевич Лященко",
+      "email": "dlyashchenko@hse.ru",
+      "photo": "photos/manager.jpeg",
+      "profile_url": "https://www.hse.ru/org/persons/925436656/?ysclid=mxenowxs6f249832855"
+    }
+  }
+}
